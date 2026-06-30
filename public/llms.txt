@@ -7,49 +7,49 @@
 ## Pages
 
 ### בית
-https://-a757324a.zappy5.app
+https://example.com
 היכנסו לעולם של צבע, השראה ויצירות מופת. מחפשים ציור אמנות מפורסם כמו לאס מנינאס או הולדת ונוס? הסטודיו הפתוח מזמין אתכם לחוות אמנות ויזואלית שמרגשת את הנשמה ומעוררת דמיון.
 
 ### תיק עבודות
-https://-a757324a.zappy5.app/portfolio
+https://example.com/portfolio
 צללו לתיק עבודות יוצא דופן של ציורי אמנות מפורסמים ויצירות מקוריות. גלו פרשנויות עכשוויות, קווים נועזים וצבעים חיים. התחילו את המסע האמנותי שלכם עוד היום.
 
 ### אודות
-https://-a757324a.zappy5.app/about
+https://example.com/about
 מה הופך ציור אמנות מפורסם כמו הולדת ונוס לנצחי? בסטודיו הפתוח אנו חוקרים את הסיפורים, הטכניקות והתשוקה שמאחורי כל יצירה. בואו להכיר את החזון שלנו מקרוב.
 
 ### צור קשר
-https://-a757324a.zappy5.app/contact
+https://example.com/contact
 מתעניינים בלאס מנינאס, מחפשים יצירה בהשראת פרנסיס בייקון או סתם רוצים לשתף רעיון? צרו קשר עם הסטודיו הפתוח. אנחנו כאן כדי להפוך את האמנות לחלק בלתי נפרד מהחיים שלכם.
 
 ### Products
-https://-a757324a.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - הסטודיו הפתוח
 
 ### Product Detail
-https://-a757324a.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - הסטודיו הפתוח
 
 ### Category
-https://-a757324a.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - הסטודיו הפתוח
 
 ### תודה על פנייתך
-https://-a757324a.zappy5.app/thank-you
+https://example.com/thank-you
 הסטודיו הפתוח - תודה על פנייתך
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-a757324a.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-a757324a.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-a757324a.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -78,8 +78,8 @@ Art & Painting
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-a757324a.zappy5.app/sitemap.xml
-- Robots: https://-a757324a.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-a757324a.zappy5.app/llms-full.txt
-- Products (JSON): https://-a757324a.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-a757324a.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

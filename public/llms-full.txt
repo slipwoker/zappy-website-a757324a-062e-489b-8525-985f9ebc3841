@@ -2,13 +2,13 @@
 
 A website dedicated to paintings and visual art. The exact nature is unclear — it could be an artist's portfolio showcasing original works, an online gallery, or a store selling paintings or art prints.
 
-Source: https://-a757324a.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו ציורי אמנות מפורסמים שעוצרים נשימה — הסטודיו הפתוח
 
-URL: https://-a757324a.zappy5.app
+URL: https://example.com
 Description: היכנסו לעולם של צבע, השראה ויצירות מופת. מחפשים ציור אמנות מפורסם כמו לאס מנינאס או הולדת ונוס? הסטודיו הפתוח מזמין אתכם לחוות אמנות ויזואלית שמרגשת את הנשמה ומעוררת דמיון.
 
 גלו ציורי אמנות מפורסמים שעוצרים נשימה — הסטודיו הפתוח
@@ -454,7 +454,7 @@ Description: היכנסו לעולם של צבע, השראה ויצירות מו
 
 ## תיק עבודות נדיר: ציורים שמספרים סיפור — הסטודיו הפתוח
 
-URL: https://-a757324a.zappy5.app/portfolio
+URL: https://example.com/portfolio
 Description: צללו לתיק עבודות יוצא דופן של ציורי אמנות מפורסמים ויצירות מקוריות. גלו פרשנויות עכשוויות, קווים נועזים וצבעים חיים. התחילו את המסע האמנותי שלכם עוד היום.
 
 תיק עבודות נדיר: ציורים שמספרים סיפור — הסטודיו הפתוח
@@ -939,7 +939,7 @@ Description: צללו לתיק עבודות יוצא דופן של ציורי א
 
 ## הכירו את הנפש שמאחורי המכחול — הסטודיו הפתוח
 
-URL: https://-a757324a.zappy5.app/about
+URL: https://example.com/about
 Description: מה הופך ציור אמנות מפורסם כמו הולדת ונוס לנצחי? בסטודיו הפתוח אנו חוקרים את הסיפורים, הטכניקות והתשוקה שמאחורי כל יצירה. בואו להכיר את החזון שלנו מקרוב.
 
 הכירו את הנפש שמאחורי המכחול — הסטודיו הפתוח
@@ -1313,7 +1313,7 @@ Description: מה הופך ציור אמנות מפורסם כמו הולדת ו
 
 ## יש לכם שאלה על ציור? דברו איתנו עכשיו — הסטודיו הפתוח
 
-URL: https://-a757324a.zappy5.app/contact
+URL: https://example.com/contact
 Description: מתעניינים בלאס מנינאס, מחפשים יצירה בהשראת פרנסיס בייקון או סתם רוצים לשתף רעיון? צרו קשר עם הסטודיו הפתוח. אנחנו כאן כדי להפוך את האמנות לחלק בלתי נפרד מהחיים שלכם.
 
 יש לכם שאלה על ציור? דברו איתנו עכשיו — הסטודיו הפתוח
@@ -1678,7 +1678,7 @@ Description: מתעניינים בלאס מנינאס, מחפשים יצירה �
 
 ## מוצרים
 
-URL: https://-a757324a.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - הסטודיו הפתוח
 
 מוצרים - הסטודיו הפתוח
@@ -1913,7 +1913,7 @@ Description: המוצרים שלנו - הסטודיו הפתוח
 
 ## פרטי המוצר
 
-URL: https://-a757324a.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - הסטודיו הפתוח
 
 פרטי המוצר - הסטודיו הפתוח
@@ -2126,7 +2126,7 @@ Description: פרטי המוצר - הסטודיו הפתוח
 
 ## מוצרים
 
-URL: https://-a757324a.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - הסטודיו הפתוח
 
 מוצרים - הסטודיו הפתוח
@@ -2363,7 +2363,7 @@ Description: מוצרים - הסטודיו הפתוח
 
 ## מדיניות פרטיות
 
-URL: https://-a757324a.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2643,7 +2643,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-a757324a.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2932,7 +2932,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-a757324a.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -3240,7 +3240,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה על פנייתך
 
-URL: https://-a757324a.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: הסטודיו הפתוח - תודה על פנייתך
 
 תודה על פנייתך
